@@ -1,0 +1,5 @@
+public class oopsbanner{
+    public static void main(Strings[] args) {
+        System.out.println(x: "OOPS");
+    }
+}
